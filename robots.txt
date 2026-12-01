@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ezz15683-crypto.github.io/sitemap.xml
